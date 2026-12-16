@@ -72,7 +72,7 @@ All results below are 100% reproducible via the built-in synthetic data generato
 ### 1. Clone & set up virtual environment
 
 ```bash
-git clone https://github.com/<your-username>/dataguard-reconciler.git
+git clone https://github.com/luismartinezfranco96/dataguard-reconciler.git
 cd dataguard-reconciler
 
 python -m venv .venv
