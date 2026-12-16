@@ -6,8 +6,10 @@
 [![Pandas](https://img.shields.io/badge/Pandas-Data%20Engineering-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![Pandera](https://img.shields.io/badge/Pandera-Data%20Quality-2E7D32?style=flat-square)](https://pandera.readthedocs.io/)
 [![OpenPyXL](https://img.shields.io/badge/OpenPyXL-Executive%20Excel-1B365D?style=flat-square)](https://openpyxl.readthedocs.io/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Interactive%20BI-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Interactive%20BI-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://dataguard-reconciler.streamlit.app)
 [![Pytest](https://img.shields.io/badge/Pytest-Verified%20Suite-0A9EDC?style=flat-square&logo=pytest&logoColor=white)](https://docs.pytest.org/)
+
+🚀 **[Live Interactive Demo](https://dataguard-reconciler.streamlit.app)** — Try the built-in synthetic audit pipeline or upload your own Excel workbooks directly in the browser.
 
 ---
 
